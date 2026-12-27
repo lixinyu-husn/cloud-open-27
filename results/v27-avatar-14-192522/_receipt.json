@@ -1,0 +1,26 @@
+{
+  "id": "v27-avatar-14-192522",
+  "status": "ok",
+  "started_at": "2026-12-27T11:26:10+00:00",
+  "finished_at": "2026-12-27T11:26:10+00:00",
+  "duration_sec": 0.16,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "fetch",
+    "keys": [
+      "urls"
+    ]
+  },
+  "files": [
+    {
+      "path": "index.json",
+      "bytes": 174
+    }
+  ],
+  "stdout_tail": "fetched 1 urls, ok=0",
+  "fetch_summary": {
+    "total": 1,
+    "ok": 0
+  }
+}
