@@ -1,0 +1,21 @@
+{
+  "key_id": "K45",
+  "generation": 1,
+  "salt": "2b29b8a250217aba4535e5e2b3df662f",
+  "owner_name": "wxl",
+  "owner_uid": "d1fff612-937d-4b03-b6d0-eb0bfb0ad8f5",
+  "base_fp": "cebfb0573447",
+  "server_repo": "lixinyu-husn/cloud-open-27",
+  "envelope": "keys/K45-gen1.enc",
+  "cron": "44 */2 * * *",
+  "concurrency_group": "eternal-K45",
+  "triad_group": "T15",
+  "triad_role": "C",
+  "peers": [
+    "K43",
+    "K44",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "active"
+}
